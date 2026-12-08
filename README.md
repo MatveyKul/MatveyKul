@@ -11,7 +11,8 @@
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-:::🚀 Обо мне
+
+🚀 Обо мне
 Я Full Stack-разработчик и занимаюсь созданием веб-приложений:
 разрабатываю пользовательские интерфейсы, серверную логику и
 взаимодействие с базами данных.
